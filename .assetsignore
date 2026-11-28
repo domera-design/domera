@@ -1,0 +1,9 @@
+worker.js
+wrangler.jsonc
+wrangler.toml
+netlify
+netlify.toml
+node_modules
+.git
+.github
+*.md
